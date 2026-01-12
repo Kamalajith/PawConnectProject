@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Help | PAWCONNECT</title>
+
+    <!-- Browser & Mobile Compatibility -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAWCONNECT AI Help – Instant pet care guidance powered by Generative AI">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/ai.js" defer></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav>
+        <div class="logo">🐾 PAWCONNECT</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="community.html">Community</a>
+            <a href="ai-help.html" class="active">AI Help</a>
+            <a href="lost-found.html">Lost & Found</a>
+            <a href="events.html">Events</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="container">
+
+    <!-- AI INTRO -->
+    <section class="card hero">
+        <h1>AI Pet Care Assistant 🤖</h1>
+        <p>
+            Get instant, reliable guidance for common pet-care questions.
+            PAWCONNECT’s AI assistant is designed to support pet parents
+            with quick information when they need it the most.
+        </p>
+        <p>
+            Whether you are a first-time pet owner or an experienced caregiver,
+            AI Help is here to assist — anytime.
+        </p>
+    </section>
+
+    <!-- HOW AI WORKS -->
+    <section class="card">
+        <h2>🧠 How AI Helps You</h2>
+        <ul>
+            <li>🐶 Answers common pet health & care questions</li>
+            <li>🍽️ Feeding, behavior & hygiene guidance</li>
+            <li>🚨 First-level emergency awareness</li>
+            <li>📚 Educational and preventive care tips</li>
+        </ul>
+        <p>
+            <em>AI provides informational guidance and does not replace professional veterinary consultation.</em>
+        </p>
+    </section>
+
+    <!-- AI INTERACTION -->
+    <section class="card">
+        <h2>💬 Ask the AI Assistant</h2>
+        <p>
+            Type your pet-related question below and receive instant guidance.
+            Be specific for better responses.
+        </p>
+
+        <!-- AI input -->
+        <input
+            id="aiQuestion"
+            type="text"
+            placeholder="Example: My puppy is not eating properly. What should I do?"
+        >
+        <button onclick="getAIResponse()">🐾 Ask AI</button>
+
+        <!-- AI Response -->
+        <div id="aiResponse" class="ai-box">
+            <p style="font-style: italic; opacity: 0.7;">Your question history will appear below:</p>
+            <ul id="aiHistory"></ul>
+        </div>
+
+        <p style="font-size: 0.85rem; opacity: 0.75; margin-top: 10px;">
+            💡 Tip: Mention your pet’s age, type (dog/cat), and symptoms for better guidance.
+        </p>
+    </section>
+
+    <!-- SAFETY & TRUST -->
+    <section class="card">
+        <h2>⚠️ Important Safety Note</h2>
+        <p>
+            PAWCONNECT AI is designed to support and educate pet parents.
+            For serious symptoms, emergencies, or long-term health issues,
+            always consult a certified veterinarian immediately.
+        </p>
+        <ul>
+            <li>🚑 Emergencies require professional medical help</li>
+            <li>🩺 AI advice is informational, not diagnostic</li>
+            <li>❤️ Pet safety is our top priority</li>
+        </ul>
+    </section>
+
+    <!-- FUTURE AI -->
+    <section class="card">
+        <h2>🚀 Future AI Enhancements</h2>
+        <ul>
+            <li>📸 Image-based symptom analysis</li>
+            <li>📊 Health history & smart reminders</li>
+            <li>🔔 Emergency alert recommendations</li>
+            <li>🧾 Vet-ready summaries for consultations</li>
+        </ul>
+    </section>
+
+    <!-- CTA -->
+    <section class="card hero">
+        <h2>🐾 Smarter Care Starts Here</h2>
+        <p>
+            Use AI responsibly, stay informed, and give your pet
+            the care and attention they deserve.
+        </p>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    © 2026 PAWCONNECT | AI-Assisted Care with Responsibility & Compassion
+</footer>
+
+</body>
+</html>

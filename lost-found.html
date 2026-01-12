@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lost & Found | PAWCONNECT</title>
+
+    <!-- Browser & Mobile Compatibility -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAWCONNECT Lost & Found – Help pets reunite with their families">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lostfound.js" defer></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav>
+        <div class="logo">🐾 PAWCONNECT</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="community.html">Community</a>
+            <a href="ai-help.html">AI Help</a>
+            <a href="lost-found.html" class="active">Lost & Found</a>
+            <a href="events.html">Events</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="container">
+
+    <!-- INTRO -->
+    <section class="card hero">
+        <h1>🐕 Lost & Found Pets</h1>
+        <p>
+            PAWCONNECT helps pet parents report and find lost pets quickly.  
+            Your report can help reunite a pet with its family.
+        </p>
+        <p>
+            Add details of your lost pet below or check recent reports from the community.
+        </p>
+    </section>
+
+    <!-- REPORT LOST PET -->
+    <section class="card">
+        <h2>📌 Report a Lost Pet</h2>
+        <p>
+            Fill in your pet’s name and last seen location. Be as detailed as possible.  
+            Reports are shared with the PAWCONNECT community to increase the chances of finding your pet.
+        </p>
+
+        <!-- Using form for accessibility, event.preventDefault in JS -->
+        <form id="lostPetForm" onsubmit="reportPet(event)">
+            <input id="petName" placeholder="Pet Name" required>
+            <input id="petLocation" placeholder="Last Seen Location" required>
+            <button type="submit">🐾 Submit Report</button>
+        </form>
+
+        <p style="font-size: 0.85rem; opacity: 0.75; margin-top: 8px;">
+            💡 Tip: Include distinguishing features of your pet for better recognition.
+        </p>
+    </section>
+
+    <!-- RECENT LOST PETS -->
+    <section class="card">
+        <h2>🗂️ Recent Lost Pet Reports</h2>
+        <p>
+            Browse through recent reports submitted by fellow pet parents.
+            If you spot a pet, please notify the owner immediately.
+        </p>
+
+        <ul id="lostList">
+            <li>No reports yet. Be the first to help!</li>
+        </ul>
+    </section>
+
+    <!-- SAFETY NOTE -->
+    <section class="card">
+        <h2>⚠️ Safety & Guidance</h2>
+        <ul>
+            <li>🩺 Never approach aggressive animals alone</li>
+            <li>📞 Contact local shelters or vets if needed</li>
+            <li>❤️ Always prioritize pet safety and owner communication</li>
+        </ul>
+    </section>
+
+    <!-- CTA -->
+    <section class="card hero">
+        <h2>🐾 Together We Can Reunite Pets</h2>
+        <p>
+            Each report strengthens our community and increases the chance
+            of a safe reunion for lost pets.
+        </p>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    © 2026 PAWCONNECT | Helping Pets Reunite with Families
+</footer>
+
+</body>
+</html>

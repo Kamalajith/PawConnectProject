@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Community | PAWCONNECT</title>
+
+    <!-- Browser & Mobile Compatibility -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAWCONNECT Community – A safe space for pet parents to connect and support each other">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/community.js" defer></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav>
+        <div class="logo">🐾 PAWCONNECT</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="community.html" class="active">Community</a>
+            <a href="ai-help.html">AI Help</a>
+            <a href="lost-found.html">Lost & Found</a>
+            <a href="events.html">Events</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="container">
+
+    <!-- COMMUNITY INTRO -->
+    <section class="card hero">
+        <h1>PAWCONNECT Community</h1>
+        <p>
+            Welcome to the heart of PAWCONNECT ❤️  
+            This is a trusted space where pet parents share experiences, ask questions,
+            offer advice, and support each other through every stage of pet ownership.
+        </p>
+        <p>
+            From first-time pet doubts to emergency guidance,
+            you are never alone here.
+        </p>
+    </section>
+
+    <!-- COMMUNITY GUIDELINES -->
+    <section class="card">
+        <h2>📌 Community Guidelines</h2>
+        <ul>
+            <li>🤝 Be respectful and kind to fellow pet parents</li>
+            <li>🩺 Medical advice should be informational, not a replacement for vets</li>
+            <li>🚫 No spam, promotions, or harmful content</li>
+            <li>🐾 Focus on pet welfare and responsible ownership</li>
+        </ul>
+    </section>
+
+    <!-- CREATE POST -->
+    <section class="card">
+        <h2>✍️ Create a Community Post</h2>
+        <p>
+            Share your pet story, ask for help, or provide guidance based on your experience.
+            Your post might help another pet parent today.
+        </p>
+
+        <textarea
+            id="postInput"
+            placeholder="Example: My puppy is not eating properly. Has anyone faced this before?"
+            rows="4">
+        </textarea>
+
+        <button onclick="addPost()">🐶 Post to Community</button>
+
+
+        <p style="font-size: 0.85rem; opacity: 0.8; margin-top: 8px;">
+            💡 Tip: Clear and descriptive posts receive better responses.
+        </p>
+        <div id="postList"></div>
+    </section>
+
+    <!-- COMMUNITY POSTS -->
+    <section class="card">
+        <h2>🗨️ Community Discussions</h2>
+        <p>
+            Browse through posts from fellow pet parents.
+            Learn, support, and contribute to the growing PAWCONNECT ecosystem.
+        </p>
+
+        <!-- Posts injected dynamically -->
+        <div id="postList"></div>
+    </section>
+
+    <!-- AI SUPPORT NOTE -->
+    <section class="card">
+        <h2>🤖 AI Assistance (Coming Smartly)</h2>
+        <p>
+            In future updates, AI will help summarize discussions,
+            suggest helpful replies, and guide users to relevant resources.
+        </p>
+        <p>
+            <em>Human empathy always comes first. AI only assists.</em>
+        </p>
+    </section>
+
+    <!-- COMMUNITY CTA -->
+    <section class="card hero">
+        <h2>🐾 Stronger Together</h2>
+        <p>
+            Every post strengthens the PAWCONNECT community.
+            Share responsibly, support genuinely, and grow together.
+        </p>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    © 2026 PAWCONNECT | Community Built on Trust, Care & Compassion
+</footer>
+
+</body>
+</html>
